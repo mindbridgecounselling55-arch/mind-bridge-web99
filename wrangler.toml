@@ -1,2 +1,4 @@
-name= "mind-bridge-web99" compatability_date="2025-12-23" [assets] directory="./"
+name= "mind-bridge-web99" 
+compatibility_date="2025-12-23"
+[assets] directory="./"
 
